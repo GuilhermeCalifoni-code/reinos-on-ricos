@@ -1,4 +1,6 @@
-# Reinos Oníricos — Plataforma de Mesa
+# Reinos Oníricos — Realtime Collaborative RPG Platform
+
+> Full-stack collaboration · React, TypeScript, Supabase Auth, RLS and Realtime.
 
 Aplicação web para preparar, organizar e conduzir campanhas de **Reinos Oníricos RPG**.
 
